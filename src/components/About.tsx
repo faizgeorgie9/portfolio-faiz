@@ -33,7 +33,7 @@ export default function About() {
             <div className="mt-8 grid gap-4 border-t border-neutral-100 pt-6">
               <div>
                 <p className="text-xs font-medium uppercase tracking-widest text-neutral-400">GPA</p>
-                <p className="mt-1 font-mono text-lg font-bold text-brand-600">3.81/4.00</p>
+                <p className="mt-1 font-mono text-lg font-bold text-brand-600">3.83/4.00</p>
               </div>
               <div>
                 <p className="text-xs font-medium uppercase tracking-widest text-neutral-400">Period</p>

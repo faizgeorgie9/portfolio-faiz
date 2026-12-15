@@ -17,7 +17,7 @@ const spaceMono = Space_Mono({
 export const metadata: Metadata = {
   title: 'Moch. Faiz Febriawan — AI Engineer',
   description:
-    'Data Science undergraduate & AI Engineer specializing in LLM pipelines, RAG architectures, and end-to-end ML systems.',
+    'AI Engineer & Data Science undergraduate building multi-agent LLM platforms, RAG architectures, multimodal NLP/VLM pipelines, and production AI backends.',
   openGraph: {
     title: 'Moch. Faiz Febriawan — AI Engineer',
     description: 'Building production-ready AI systems.',

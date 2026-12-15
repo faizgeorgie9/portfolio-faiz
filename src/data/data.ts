@@ -14,9 +14,10 @@ export const EXPERIENCES = [
     type: 'AI Developer Intern',
     title: 'AI Developer Intern',
     bullets: [
-      'Engineered an automated multi-platform social media ingestion pipeline (Playwright, curl_cffi, SQLite) intercepting raw GraphQL/XHR streams across X, Instagram, Threads, and TikTok with anti-bot evasion and session persistence.',
-      'Built an end-to-end multimodal NLP pipeline for 11-class emotion extraction, sentiment analysis, and viral velocity scoring, processing multi-source engagement data to identify high-performing content patterns.',
-      'Developed an automated Generative AI media creation workflow integrating LiteLLM batch prompt orchestration with ComfyUI to generate high-resolution image assets and AnimateDiff video outputs.',
+      'Architected and maintained a production multi-tenant AI Employee platform (FastAPI, PostgreSQL, Hermes runtime) orchestrating autonomous LLM agents with per-agent RAG/KB isolation, 5-layer tenant memory, RBAC, versioned SKILL.md security scanning, and BYOK/OpenRouter multi-model routing.',
+      'Engineered omnichannel AI agent workflows and tool integrations—delivering bilingual (EN/ID) KB-grounded WhatsApp Customer Service automation (Meta Cloud API, Evolution API) with human-agent handover, per-agent Telegram bots with group sync webhooks, MCP/OAuth connectors (Instagram, YouTube, Canva), and Gemini STT / Edge-TTS voice pipelines.',
+      'Built and Dockerized an end-to-end multimodal NLP & VLM intelligence pipeline (Prefect 2, Playwright, curl_cffi, SQLite WAL, FastAPI, React) ingesting 7,900+ posts and 41,600+ comments across 4 platforms for 11-class emotion classification, mDeBERTa zero-shot analysis, IndoBERT/spaCy NER, VLM/audio storyboard analysis, and bilingual script generation.',
+      'Engineered production AI data & infrastructure pipelines—including a multi-tier anti-bot scraping engine tracking 1,056+ AI tools into Supabase (FastAPI/WebSocket live logs, Streamlit Ops Hub), idempotent GSC/GA4 GEO analytics pipelines, and Linux VPS hardening/optimization (composite DB indexes, TTL caching, systemd cgroup limits, 60% polling reduction, GitHub Actions CI/CD).',
     ],
   },
   {
@@ -65,16 +66,27 @@ export const EXPERIENCES = [
 
 export const SKILLS = [
   {
-    title: 'AI / ML',
-    color: 'bg-sky-50 border-sky-100',
-    iconBg: 'bg-sky-100 text-sky-700',
-    tags: ['TensorFlow', 'PyTorch', 'Scikit-Learn', 'HuggingFace', 'YOLO', 'OpenCV'],
-  },
-  {
-    title: 'LLM & NLP',
+    title: 'LLM, Agents & NLP',
     color: 'bg-violet-50 border-violet-100',
     iconBg: 'bg-violet-100 text-violet-700',
-    tags: ['LangChain', 'LangGraph', 'RAG', 'Prompt Engineering', 'Vector DB', 'OpenAI API'],
+    tags: [
+      'Multi-Agent Systems',
+      'MCP',
+      'RAG',
+      'LangChain',
+      'LangGraph',
+      'LiteLLM',
+      'Prompt Engineering',
+      'Vector DB',
+      'IndoBERT / spaCy',
+      'Gemini STT & Edge-TTS',
+    ],
+  },
+  {
+    title: 'AI / ML & Multimodal',
+    color: 'bg-sky-50 border-sky-100',
+    iconBg: 'bg-sky-100 text-sky-700',
+    tags: ['PyTorch', 'TensorFlow', 'HuggingFace', 'Scikit-Learn', 'VLM', 'YOLO', 'OpenCV', 'ComfyUI'],
   },
   {
     title: 'Languages',
@@ -83,43 +95,53 @@ export const SKILLS = [
     tags: ['Python', 'TypeScript', 'SQL', 'R', 'C++', 'PHP'],
   },
   {
-    title: 'Web & API',
+    title: 'Web, API & Automation',
     color: 'bg-emerald-50 border-emerald-100',
     iconBg: 'bg-emerald-100 text-emerald-700',
-    tags: ['FastAPI', 'Flask', 'Django', 'Next.js', 'Tailwind CSS', 'Prisma'],
+    tags: [
+      'FastAPI',
+      'Next.js',
+      'React',
+      'WebSockets',
+      'Streamlit',
+      'Playwright',
+      'SeleniumBase',
+      'OAuth 2.0',
+      'WhatsApp / Telegram APIs',
+    ],
   },
   {
-    title: 'Data Engineering',
+    title: 'Data Engineering & DB',
     color: 'bg-rose-50 border-rose-100',
     iconBg: 'bg-rose-100 text-rose-700',
-    tags: ['Apache Airflow', 'Apache Spark', 'RabbitMQ', 'PostgreSQL', 'MySQL', 'Supabase'],
+    tags: ['Prefect', 'Apache Airflow', 'Apache Spark', 'PostgreSQL', 'Supabase', 'SQLite (WAL)', 'RabbitMQ', 'GA4 / GSC API'],
   },
   {
-    title: 'DevOps & BI',
+    title: 'DevOps, Infra & BI',
     color: 'bg-slate-50 border-slate-100',
     iconBg: 'bg-slate-100 text-slate-700',
-    tags: ['Docker', 'AWS', 'Git', 'Tableau', 'Power BI', 'Looker Studio'],
+    tags: ['Docker', 'Linux VPS', 'Nginx', 'GitHub Actions', 'AWS', 'Git', 'Tableau', 'Power BI'],
   },
 ]
 
 export const RECENT_CERTIFICATIONS = [
   {
+    title: 'Gemini Student',
+    issuer: 'Google',
+    year: '2026',
+    href: 'https://drive.google.com/file/d/1KtsGpg09wC20c_h6TOiLHW8_O7Zh60l1/view?usp=sharing',
+  },
+  {
     title: 'AWS Cloud Computing',
     issuer: 'AWS / Cloud Computing',
     year: '2025',
-    href: 'https://drive.google.com/file/d/11QdJUtQ7IjHBrlPB6P-P5aAyRFPosw_E/view?usp=sharing',
-  },
-  {
-    title: 'Basic Artificial Intelligence',
-    issuer: 'Dicoding',
-    year: '2024',
-    href: 'https://drive.google.com/file/d/1ZiWvd8I6StsPCnaQUo3RbUAQxngt6_B9/view?usp=sharing',
+    href: 'https://drive.google.com/file/d/1sD4rfAbHM0TN9zsdOzCZ4elqn2VZ79iv/view?usp=sharing',
   },
   {
     title: 'Data Analytics',
     issuer: 'Luar Sekolah',
     year: '2025',
-    href: 'https://drive.google.com/file/d/1lENRQKn4QDYGkJHmoQ3TIj-U_3Y1mO_9/view?usp=sharing',
+    href: 'https://drive.google.com/file/d/12l2ycvcDrZzQkOsDz3yC_uRPVAV0GHDW/view?usp=sharing',
   },
 ]
 

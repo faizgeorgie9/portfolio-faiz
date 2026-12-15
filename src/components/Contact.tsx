@@ -26,11 +26,11 @@ export default function Contact() {
                 <MapPin size={18} aria-hidden="true" />
                 Surabaya, Indonesia
               </p>
-              <a href="https://github.com/faizgeorgie9" className="flex items-center gap-3 rounded-lg px-2 py-1 text-neutral-200 transition-colors hover:bg-brand-400/10 hover:text-brand-100">
+              <a href="https://github.com/faizgeorgie9" target="_blank" rel="noreferrer" className="flex items-center gap-3 rounded-lg px-2 py-1 text-neutral-200 transition-colors hover:bg-brand-400/10 hover:text-brand-100">
                 <Github size={18} aria-hidden="true" />
                 GitHub
               </a>
-              <a href="https://www.linkedin.com/" className="flex items-center gap-3 rounded-lg px-2 py-1 text-neutral-200 transition-colors hover:bg-brand-400/10 hover:text-brand-100">
+              <a href="https://www.linkedin.com/in/faiz-febriawan-028605208" target="_blank" rel="noreferrer" className="flex items-center gap-3 rounded-lg px-2 py-1 text-neutral-200 transition-colors hover:bg-brand-400/10 hover:text-brand-100">
                 <Linkedin size={18} aria-hidden="true" />
                 LinkedIn
               </a>

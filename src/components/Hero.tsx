@@ -15,11 +15,11 @@ export default function Hero() {
             Moch. Faiz Febriawan
           </h1>
           <h2 className="mt-5 text-2xl sm:text-3xl font-medium text-brand-600">
-            Data Science Student & AI Engineer
+            AI Engineer & Data Science Undergraduate
           </h2>
           <p className="mt-6 max-w-2xl text-lg leading-8 text-neutral-500 font-light">
-            Data Science student at State University of Surabaya specializing in machine learning,
-            analytics, LLM systems, web automation, and data-driven product experiences.
+            Data Science undergraduate at State University of Surabaya building production multi-agent
+            LLM platforms, RAG architectures, multimodal NLP/VLM pipelines, and scalable AI backends.
           </p>
 
           <div className="mt-9 flex flex-wrap items-center gap-3">
@@ -48,7 +48,9 @@ export default function Hero() {
               <Mail size={18} aria-hidden="true" />
             </a>
             <a
-              href="https://www.linkedin.com/"
+              href="https://www.linkedin.com/in/faiz-febriawan-028605208"
+              target="_blank"
+              rel="noreferrer"
               className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-neutral-200 text-neutral-500 transition-all hover:border-brand-300 hover:bg-brand-50 hover:text-brand-700"
               aria-label="LinkedIn"
             >
@@ -56,6 +58,8 @@ export default function Hero() {
             </a>
             <a
               href="https://github.com/faizgeorgie9"
+              target="_blank"
+              rel="noreferrer"
               className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-neutral-200 text-neutral-500 transition-all hover:border-brand-300 hover:bg-brand-50 hover:text-brand-700"
               aria-label="GitHub"
             >
